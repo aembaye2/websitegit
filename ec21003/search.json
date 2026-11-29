@@ -10,133 +10,163 @@
     ]
   },
   {
-    "objectID": "Ch00-formula.html",
-    "href": "Ch00-formula.html",
-    "title": "1  Symbols, abbr. and formula",
-    "section": "",
-    "text": "Symbols and abbr\n\n\\(L=\\) Labor units, in persons or in hours\n\\(K=\\) Amount of physical capital\n\\(H=\\) Amount of human capital\n\\(N=\\) Amount of Natural resources\n\\(MB=\\) Marginal Benefit; \\(MC=\\) Marginal Cost; \\(MP=\\) Marginal Product\n\\(HH_s\\ or\\ hh_s=\\) house holds\n\\(PPF=\\) Production possibility Frontier\n\\(D=\\) Demand curve\n\\(GDP=\\) Gross Domestic Product\n\\(GNP=\\) Gross National Product\n\\(Y=\\) Consumers’ income, National Income, or GDP\n\\(C=\\) consumption; \\(\\mathrm{I}=\\) investment; \\(G=\\) Government purchases;\n\\(NX=\\) Net exports, which is (X-M) where \\(X=\\) exports; \\(M=\\) imports\n\\(CPI=\\) Consumer Price Index\n\\(Y/L=\\) Output per person, (Labor) Productivity\n\\(K/L=\\) Capital per worker (per person)\n\\(H/L=\\) Human capital per person\n\\(i=\\) Nominal interest rate; \\(r=\\) Real interest rate; \\(\\pi\\) Inflation or sometimes profit\n\\(P=\\) Price of a good or the price level\n\\(G=\\) government purchases ; \\(G\\&S=\\) Goods and services ; \\(Govt=\\) government\n\\(Q=\\) Quantity or amount of the good or service\n\\(S_{pvt}=\\) Private saving\n\\(S_{gov} \\ or \\ S_{pub}=\\) Public or government saving\n\\(T=\\) Net taxes, which is (Taxes-govt transfers)\n\\(RGDP=\\) Real GDP\n\\(NGDP=\\) Nominal GDP\n\\(S=\\) Supply Curve, or National Saving (in another context)\n\\(W=\\) Nominal Wage\n\\(w=\\) Real wage\n\\(A=\\) Technology or Total factor productivity\n\\(TFP=\\) Total factor productivity\n\n\n\nFormula*\n\n\\(\\text{growth of variable X }= (\\dfrac{X_{yr2}- X_{yr1}}{X_{yr1}})\\cdot 100 =  (\\dfrac{X_{yr2}}{X_{yr1}}-1)\\cdot 100\\)\n\\(Y = C + I + G + NX= C + I + G + X- M\\)\n\\(NGDP = \\text{Output of a given year valued at that year's prices}\\)\n\\(RGDP = \\text{Output of a given year valued at base year prices}\\)\n\\(GDP\\ deflator= \\dfrac{NGDP}{RGDP}\\times 100\\)\n\\[\n  \\begin{aligned}\n  GNP &= GDP + \\text{Net factor payments from abroad} \\\\\n      &= GDP + \\text{Income of domestic factors earned abroad} \\\\\n      &\\qquad - \\text{Income of foreign factors earned at home}\n  \\end{aligned}\n  \\]\n\\(CPI = \\dfrac{\\text{Cost of basket using current prices}}{\\text{Cost of basket using base year prices}}\\times 100\\)\n\\(\\text{Number of years for a variable to double} \\approx \\dfrac{70}{\\text{Growth rate of the varible}}\\)\n\\(\\text{Amount in Today's dollar} = \\text{Amount in year T}  \\times \\dfrac{\\text{Price level today}}{\\text{Price level in year T}}\\)\n\\(r = i - \\pi\\)\n\\(Y_d = Y -TR- T=\\) disposable income\n\nFor closed economy:\n\n\\(S_{pvt} = Y + TR - T -C\\)\n\\(S_{gov} = T-TR-G\\)\n\\(S= S_{pvt}+S_{gov}= Y-C-G\\)\n\\(S = I\\)\n\\(u-rate= 100\\times \\dfrac{\\# Unemployed}{\\# Labor\\ Force}\\)\n\\(L.F\\ partic.\\ rate= 100\\times \\dfrac{\\# Labor\\ Force}{\\# Adult\\ popn}\\)\n\nAdded for Exam 3:\n\n\\(Aggr. \\ demand: \\ Y_d= C+I+G+NX\\)\n\\(Aggr. \\ supply : Y_S= Y_N + a(P - P^e)\\)\n\\(Asset = Liabilities + Capital\\)\n\\(MS = mm\\times MB= \\frac{1}{R}\\times MB\\)\n\\(V= \\frac{P\\times Y}{M}\\Rightarrow M\\times V = P\\times Y\\)\n\nThe above equation in growth form:\n\n\\(g_M + g_V = g_P + g_Y\\)\n\\(FFTR= \\pi + r^{*} + \\frac{1}{2}\\times inflationGap + \\frac{1}{2} GDPGap= \\pi + r^{*} + \\frac{1}{2}\\cdot (\\pi-\\pi^{*}) + \\frac{1}{2}\\cdot (y-y_f)\\)",
-    "crumbs": [
-      "<span class='chapter-number'>1</span>  <span class='chapter-title'>***Symbols, abbr. and formula***</span>"
-    ]
-  },
-  {
     "objectID": "Ch01-exam1.html",
     "href": "Ch01-exam1.html",
-    "title": "2  Review for Exam 1",
+    "title": "1  Review for Exam 1",
     "section": "",
-    "text": "2.1 Key Concepts and Definitions",
+    "text": "1.1 Key Concepts and Definitions",
     "crumbs": [
-      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Review for Exam 1</span>"
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Review for Exam 1</span>"
     ]
   },
   {
     "objectID": "Ch01-exam1.html#key-concepts-and-definitions",
     "href": "Ch01-exam1.html#key-concepts-and-definitions",
-    "title": "2  Review for Exam 1",
+    "title": "1  Review for Exam 1",
     "section": "",
     "text": "Chapter 1\n\nThree key economic ideas\nEfficiency vs Equality\nTechnical vs Allocative efficiency\nPositive vs Normative Analysis\nTypes of Economies\nRole of economic models\nMicro vs. Macro\n\nChapter 2\n\nProduction Possibilities Frontier (PPF)\nOpportunity Cost\nComparative advantage vs Absolute advantage\nComplete specialization\nGains from trade\nMarket system\nCircular flow diagram\n\n\n\nChapter 3\n\nPerfectly competitive markets\nLaw of Demand / Law of Supply\nSupply and Demand curves vs. quantity supplied and quantity demanded\nSupply and Demand schedules\nEffect of change in price – change in quantity supplied/demanded\nFactors that shift Demand (external factors of Demand)\nFactors that shift Supply (external factors of Supply)\nSubstitute vs complement and normal vs inferior\nEquilibrium – identifying and interpreting\nInterpreting shifts and double shifts",
     "crumbs": [
-      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Review for Exam 1</span>"
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Review for Exam 1</span>"
     ]
   },
   {
     "objectID": "Ch01-exam1.html#sample-multiple-choice-questions",
     "href": "Ch01-exam1.html#sample-multiple-choice-questions",
-    "title": "2  Review for Exam 1",
-    "section": "2.2 Sample Multiple Choice questions",
-    "text": "2.2 Sample Multiple Choice questions\n\n\nShow the Widget \nLoading practice questions …",
+    "title": "1  Review for Exam 1",
+    "section": "1.2 Sample Multiple Choice questions",
+    "text": "1.2 Sample Multiple Choice questions\n\n\nShow the Widget \nLoading practice questions …",
     "crumbs": [
-      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Review for Exam 1</span>"
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Review for Exam 1</span>"
     ]
   },
   {
     "objectID": "Ch01-exam1.html#worksheet",
     "href": "Ch01-exam1.html#worksheet",
-    "title": "2  Review for Exam 1",
-    "section": "2.3 Worksheet",
-    "text": "2.3 Worksheet\n\nConsider the following scenario: Saudi Arabia and the United States each have 100 worker hours per week to produce oil, corn, or a combination of both. The following table shows their production possibilities:\n\n\n\nWhat is Saudi Arabia’s opportunity cost of producing: 1 barrel of oil? _______\n1 bushel of corn? ______\nWhat is the United States’ opportunity cost of producing: 1 barrel of oil? _______ 1 bushel of corn? ______\nWho has the absolute advantage in oil production? ___________\nWho has the absolute advantage in corn production? ___________\nWho has the comparative advantage in oil production? ___________\nWho has the comparative advantage in corn production? ___________\n\n\n\nAnswer Key\n\n\n1/4; 4\n2; 1/2\nSaudi Arabia\nUSA\nSaudi Arabia\nUSA\n\n\n\nUse the information from Question 1. Graph the Production Possibilities Frontier for both countries.\n\n\n\nAnswer Key\n\nWith oil on the x-axis and corn on the y-axis, Saudi Arabia’s PPF has an x-intercept of 100 and a y-intercept of 25. The United States’ PPF has an x-intercept of 50 and a y-intercept of 100. Both PPFs are linear, assuming that the opportunity cost is constant at every point along each PPF.\n\n\n\n\n\nFill in the following table assuming complete specialization and a trade action of: Saudi Arabia trades 45 barrels of oil for 40 bushels of corn.\n\n\nAnswer Key\n\nThe following table shows production and consumption of two countries for Lemonade and Pizza. If the terms of trade is 193 Pitchers of Lemonade to 110 pizzas, fill in the blank given by the letters if each country completely specializes in the good in which it has the applicable advantage.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nU.S.\n\n\nChina\n\n\n\n\nLemonade in Pitchers\nPizza\nLemonade in Pitchers\nPizza\n\n\n\n\nProduction & Consumption without Trade\n200\n100\n180\n180\n\n\nProduction with trade\n400\n0\n0\n360\n\n\nTrade Action\na\nb\nc\nd\n\n\nConsumption with trade\ne\nf\ng\nh\n\n\nGains from trade\ni\nj\nk\nl\n\n\n\n\n\nAnswer Key\n\nGraph the supply and demand curves using the following supply and demand schedule. Label the equilibrium price and quantity.\n\n\n\nAnswer if there is shortage or surplus at each price of the good\n\n\nAnswer Key\n\n\n\n\n\n\n\nPrice\nQd\nQs\nShortage\n\n\n\n\n4\n10000\n6000\n4000\n\n\n8\n9000\n7000\n2000\n\n\n12\n8000\n8000\n0\n\n\n16\n7000\n9000\n-2000\n\n\n20\n6000\n10000\n-4000\n\n\n\n\n\n\n\n\nEffect of Shift of Demand and Supply on Eq’m Price and Quantity:\n\nEach of the events listed below has an impact on the market for smartphones. For each event, identify which curve is affected (supply or demand or both for smartphones), the direction in which it shifts, and the resulting impact on the equilibrium price and quantity of smartphones.\n\nThe price of tablets increases.\nConsumers’ incomes decrease, and smartphones are a normal good.\nThe price of semiconductor chips used to manufacture smartphones increases.\nA new social trend increases consumers’ preference for smartphones.\nConsumers expect the price of smartphones to fall in the future.\nA technological advance in the manufacture of smartphones occurs.\nThe prices of smartphone cases and wireless earbuds are reduced.\n\n\n\nAnswer Key\n\n\nDemand shifts right, equilibrium price goes up, quantity goes up.\nDemand shifts left, equilibrium price goes down, quantity goes down.\nSupply shifts left, equilibrium price goes up, quantity goes down.\nDemand shifts right, equilibrium price goes up, quantity goes up.\nDemand shifts left, equilibrium price goes down, quantity goes down (currently).\nSupply shifts right, equilibrium price goes down, quantity goes up.\nDemand shifts right, equilibrium price goes up, quantity goes up.",
+    "title": "1  Review for Exam 1",
+    "section": "1.3 Worksheet",
+    "text": "1.3 Worksheet\n\nConsider the following scenario: Saudi Arabia and the United States each have 100 worker hours per week to produce oil, corn, or a combination of both. The following table shows their production possibilities:\n\n\n\nWhat is Saudi Arabia’s opportunity cost of producing: 1 barrel of oil? _______\n1 bushel of corn? ______\nWhat is the United States’ opportunity cost of producing: 1 barrel of oil? _______ 1 bushel of corn? ______\nWho has the absolute advantage in oil production? ___________\nWho has the absolute advantage in corn production? ___________\nWho has the comparative advantage in oil production? ___________\nWho has the comparative advantage in corn production? ___________\n\n\n\nAnswer Key\n\n\n1/4; 4\n2; 1/2\nSaudi Arabia\nUSA\nSaudi Arabia\nUSA\n\n\n\nUse the information from Question 1. Graph the Production Possibilities Frontier for both countries.\n\n\n\nAnswer Key\n\nWith oil on the x-axis and corn on the y-axis, Saudi Arabia’s PPF has an x-intercept of 100 and a y-intercept of 25. The United States’ PPF has an x-intercept of 50 and a y-intercept of 100. Both PPFs are linear, assuming that the opportunity cost is constant at every point along each PPF.\n\n\n\n\n\nFill in the following table assuming complete specialization and a trade action of: Saudi Arabia trades 45 barrels of oil for 40 bushels of corn.\n\n\nAnswer Key\n\nThe following table shows production and consumption of two countries for Lemonade and Pizza. If the terms of trade is 193 Pitchers of Lemonade to 110 pizzas, fill in the blank given by the letters if each country completely specializes in the good in which it has the applicable advantage.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nU.S.\n\n\nChina\n\n\n\n\nLemonade in Pitchers\nPizza\nLemonade in Pitchers\nPizza\n\n\n\n\nProduction & Consumption without Trade\n200\n100\n180\n180\n\n\nProduction with trade\n400\n0\n0\n360\n\n\nTrade Action\na\nb\nc\nd\n\n\nConsumption with trade\ne\nf\ng\nh\n\n\nGains from trade\ni\nj\nk\nl\n\n\n\n\n\nAnswer Key\n\nGraph the supply and demand curves using the following supply and demand schedule. Label the equilibrium price and quantity.\n\n\n\nAnswer if there is shortage or surplus at each price of the good\n\n\nAnswer Key\n\n\n\n\n\n\n\nPrice\nQd\nQs\nShortage\n\n\n\n\n4\n10000\n6000\n4000\n\n\n8\n9000\n7000\n2000\n\n\n12\n8000\n8000\n0\n\n\n16\n7000\n9000\n-2000\n\n\n20\n6000\n10000\n-4000\n\n\n\n\n\n\n\n\nEffect of Shift of Demand and Supply on Eq’m Price and Quantity:\n\nEach of the events listed below has an impact on the market for smartphones. For each event, identify which curve is affected (supply or demand or both for smartphones), the direction in which it shifts, and the resulting impact on the equilibrium price and quantity of smartphones.\n\nThe price of tablets increases.\nConsumers’ incomes decrease, and smartphones are a normal good.\nThe price of semiconductor chips used to manufacture smartphones increases.\nA new social trend increases consumers’ preference for smartphones.\nConsumers expect the price of smartphones to fall in the future.\nA technological advance in the manufacture of smartphones occurs.\nThe prices of smartphone cases and wireless earbuds are reduced.\n\n\n\nAnswer Key\n\n\nDemand shifts right, equilibrium price goes up, quantity goes up.\nDemand shifts left, equilibrium price goes down, quantity goes down.\nSupply shifts left, equilibrium price goes up, quantity goes down.\nDemand shifts right, equilibrium price goes up, quantity goes up.\nDemand shifts left, equilibrium price goes down, quantity goes down (currently).\nSupply shifts right, equilibrium price goes down, quantity goes up.\nDemand shifts right, equilibrium price goes up, quantity goes up.",
     "crumbs": [
-      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Review for Exam 1</span>"
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Review for Exam 1</span>"
     ]
   },
   {
     "objectID": "Ch02-exam2.html",
     "href": "Ch02-exam2.html",
-    "title": "3  Review for Exam 2",
+    "title": "2  Review for Exam 2",
     "section": "",
-    "text": "3.1 Key Concepts and Definitions\nChapter 8: GDP\nChapter 9: Unemployment and Inflation\nChapter 10: Longrun Economic Growth, Saving + Investment, Business Cycle",
+    "text": "2.1 Key Concepts and Definitions\nChapter 8: GDP\nChapter 9: Unemployment and Inflation\nChapter 10: Longrun Economic Growth, Saving + Investment, Business Cycle",
     "crumbs": [
-      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Review for Exam 2</span>"
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Review for Exam 2</span>"
     ]
   },
   {
     "objectID": "Ch02-exam2.html#key-concepts-and-definitions",
     "href": "Ch02-exam2.html#key-concepts-and-definitions",
-    "title": "3  Review for Exam 2",
+    "title": "2  Review for Exam 2",
     "section": "",
     "text": "Gross Domestic Product (GDP) –- what does it measure?\nFinal good and intermediate good\nTotal Production = Total Income = Total Spending\nComponents of GDP: What is included in C, I, G, NX?\nLimitations or imperfections of GDP\nCalculating Nominal GDP, Real GDP, and the GDP Deflator\nCalculating inflation from Nominal and Real GDP\nOther measures of total production and total income: GNP, National income, disposable income, etc\n\n\n\nHow we segment the population with regards to Unemployment\nHousehold survey and employment survey\nCalculating unemployment rate, labor force participation rate, and the employment-population ratio\nDiscouraged workers\nDistinguishing the three types of unemployment: Frictional, Structural and cyclical\n\nFull employment and the Natural Rate of Unemployment\n\nCalculating the Consumer Price Index (CPI)\n\nCalculating inflation\nIndexation\nShortcomings or imperfections of CPI: Substitution Bias, Quality Bias, New goods Bias and Outlet Bias\nNominal vs. Real Interest rates and their relationship\nUses of CPI: Converting prices to today’s dollars, converting nominal variables to real variables\n\n\n\nDistingish GDP, real GDP and real GDP per capita\nCalculating growth from one year to the next\n“Constant growth rate rule”: given the economy grows at different rate for several years, what would be the equivalent constant rate of growth?\nTwo ways of average growth rates: simple and compound\nRule of 70\nDeterminants of long-run economic growth\nActual vs. Potential GDP\nFinancial System: financial markets vs. financial intermediaries\nDirect finance vs. indirect finance\nSavings (private, government and national/aggregate saving) and Investment Identity\nDistinguish the difference between Saving and investment\nThe Market for Loanable Funds-– Analyzing effects of shifts and movements along.\nCrowding out",
     "crumbs": [
-      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Review for Exam 2</span>"
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Review for Exam 2</span>"
     ]
   },
   {
     "objectID": "Ch02-exam2.html#sample-multiple-choice-questions",
     "href": "Ch02-exam2.html#sample-multiple-choice-questions",
-    "title": "3  Review for Exam 2",
-    "section": "3.2 Sample Multiple Choice Questions",
-    "text": "3.2 Sample Multiple Choice Questions\n\n\nShow the Widget \nLoading practice questions …",
+    "title": "2  Review for Exam 2",
+    "section": "2.2 Sample Multiple Choice Questions",
+    "text": "2.2 Sample Multiple Choice Questions\n\n\nShow the Widget \nLoading practice questions …",
     "crumbs": [
-      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Review for Exam 2</span>"
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Review for Exam 2</span>"
     ]
   },
   {
     "objectID": "Ch02-exam2.html#workout-practice-interactive",
     "href": "Ch02-exam2.html#workout-practice-interactive",
-    "title": "3  Review for Exam 2",
-    "section": "3.3 Workout Practice (Interactive)",
-    "text": "3.3 Workout Practice (Interactive)\n\nShow the Widget \nLoading practice questions …",
+    "title": "2  Review for Exam 2",
+    "section": "2.3 Workout Practice (Interactive)",
+    "text": "2.3 Workout Practice (Interactive)\n\nShow the Widget \nLoading practice questions …",
     "crumbs": [
-      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Review for Exam 2</span>"
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Review for Exam 2</span>"
     ]
   },
   {
     "objectID": "Ch03-exam3.html",
     "href": "Ch03-exam3.html",
-    "title": "4  Review for Exam 3",
+    "title": "3  Review for Exam 3",
     "section": "",
-    "text": "4.1 Key Concepts and Definitions\nChapter 13: Aggregate Demand and Aggregate Supply\nChapter 14: Money, Banks, and the Federal Reserve System:\nChapter 15: Monetary Policy:",
+    "text": "3.1 Key Concepts and Definitions\nChapter 13: Aggregate Demand and Aggregate Supply\nChapter 14: Money, Banks, and the Federal Reserve System:\nChapter 15: Monetary Policy:",
     "crumbs": [
-      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Review for Exam 3</span>"
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Review for Exam 3</span>"
     ]
   },
   {
     "objectID": "Ch03-exam3.html#key-concepts-and-definitions",
     "href": "Ch03-exam3.html#key-concepts-and-definitions",
-    "title": "4  Review for Exam 3",
+    "title": "3  Review for Exam 3",
     "section": "",
     "text": "Why is Aggregate Demand (AD) downward sloping?\nShifts of AD versus movement along\nVariables that shift AD\nShort-Run Aggregate Supply (SRAS) versus Long-Run Aggregate Supply (LRAS)\nShifts of SRAS versus movement along\nMacroeconomic equilibrium in the short- and long-run\nCharacteristics of the macro equilibria\nStatic versus Dynamic Model\nCauses of inflation\n\n\n\nWhat is money?\nFunctions of money\nWhat can serve as money?\nTypes of money – Commodity vs fiat\nM1 and M2 money supply\nFractional reserve banking\nReserve requirement\nMoney multiplier\nMoney creation process\nThe Federal Reserve system\nThe Quantity Theory of Money – velocity and inflation\n\n\n\nMonetary policy goals\nMonetary policy tools\nFederal Open Market Committee (FOMC)\nMoney supply and demand\nFederal Funds market graph – shifts and interpretation\nEffects of monetary policy\nExpansionary vs contractionary\nInterpretation using static and dynamic AD/AS model.\nThe Taylor Rule, Fed Funds Target Rate.",
     "crumbs": [
-      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Review for Exam 3</span>"
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Review for Exam 3</span>"
     ]
   },
   {
     "objectID": "Ch03-exam3.html#sampple-multiple-choice",
     "href": "Ch03-exam3.html#sampple-multiple-choice",
-    "title": "4  Review for Exam 3",
-    "section": "4.2 Sampple Multiple Choice",
-    "text": "4.2 Sampple Multiple Choice\n\nWhich of the following is NOT true when we are in a long-run macroeconomic equilibrium?\n\n\nWe have full employment\nImports equals exports\nUnemployment is at the natural rate\nReal GDP equals Potential GDP\n\n\nWhich of the following best describes ﬁscal policy?\n\n\nA model that explains short-run ﬂuctuations in real GDP and the price level.\nChanges in federal taxes and purchases that are intended to achieve macroeconomic policy objectives\nA combination of inﬂation and recession, usually resulting from a supply shock.\nThe actions the Federal Reserve takes to manage the money supply and interest rates to achieve macroeconomic policy objectives.\n\n\nWhich of the following best describes monetary policy?\n\n\nChanges in federal taxes and purchases intended to achieve macroeconomic policy objectives.\nA combination of inﬂation and recession, usually resulting from a supply shock.\nA model that explains short-run ﬂuctuations in real GDP and the price level.\nThe actions the Federal Reserve takes to manage the money supply and interest rates to achieve macroeconomic policy objectives.\n\n\nWhich of the following institutions determines the quantity of money in the economy as its most important task?\n\n\nFederal Reserve Board of Governors\nCentral Bank\nFederal Open Market Committee\nU.S. Department of the Treasury\n\n\nWhich of the following is NOT a component of the M1 money supply?\n\n\nSavings deposits\nCoins and currency\nCredit Card balances\nCheckable deposits",
+    "title": "3  Review for Exam 3",
+    "section": "3.2 Sampple Multiple Choice",
+    "text": "3.2 Sampple Multiple Choice\n\nWhich of the following is NOT true when we are in a long-run macroeconomic equilibrium?\n\n\nWe have full employment\nImports equals exports\nUnemployment is at the natural rate\nReal GDP equals Potential GDP\n\n\nWhich of the following best describes ﬁscal policy?\n\n\nA model that explains short-run ﬂuctuations in real GDP and the price level.\nChanges in federal taxes and purchases that are intended to achieve macroeconomic policy objectives\nA combination of inﬂation and recession, usually resulting from a supply shock.\nThe actions the Federal Reserve takes to manage the money supply and interest rates to achieve macroeconomic policy objectives.\n\n\nWhich of the following best describes monetary policy?\n\n\nChanges in federal taxes and purchases intended to achieve macroeconomic policy objectives.\nA combination of inﬂation and recession, usually resulting from a supply shock.\nA model that explains short-run ﬂuctuations in real GDP and the price level.\nThe actions the Federal Reserve takes to manage the money supply and interest rates to achieve macroeconomic policy objectives.\n\n\nWhich of the following institutions determines the quantity of money in the economy as its most important task?\n\n\nFederal Reserve Board of Governors\nCentral Bank\nFederal Open Market Committee\nU.S. Department of the Treasury\n\n\nWhich of the following is NOT a component of the M1 money supply?\n\n\nSavings deposits\nCoins and currency\nCredit Card balances\nCheckable deposits",
     "crumbs": [
-      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Review for Exam 3</span>"
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Review for Exam 3</span>"
     ]
   },
   {
     "objectID": "Ch03-exam3.html#workout",
     "href": "Ch03-exam3.html#workout",
-    "title": "4  Review for Exam 3",
-    "section": "4.3 Workout",
-    "text": "4.3 Workout\n\nBriefly explain how each of the following events would affect the aggregate demand curve (draw the graph and use your words):\n\n\nA decrease in the price level.\nA decrease in government purchases.\nLower state personal income taxes\nLower interest rates.\nA lower exchange rate between the dollar and foreign currencies.\n\n\nConsider the following T-account.\n\n\nIf the reserve ratio is 20%, what amount is the bank holding in reserves and what amount would the bank loan out?\n\nWhat is the Velocity of money given the following economic conditions:\n\n\nMoney Supply = $50,000,000\nPrice Level = 115\nReal Output = 1,000,000 units\n\n\nAnswer the questions below given the following data\n\n\nMoney Supply Growth = 7%\nVelocity of Money Growth = 1%\nReal Output Growth = 6%\n\n\nWhat is the inflation rate\nWhat would the inflation rate be if the velocity of money was constant instead?\n\n\nConsider the following economic conditions:\n\n\nEquilibrium Fed Funds Rate = 2.5%\nCurrent inflation rate = 4.0%\nFed’s inflation target = 2.0%\nOutput gap = 0.2%\n\nIf the Fed places equal importance on the inﬂation and output gaps, what must the Federal funds target rate be?\n\nIf the monetary base is $4 trillion and the money supply is $16 trillion, what is the value of the money multiplier?",
+    "title": "3  Review for Exam 3",
+    "section": "3.3 Workout",
+    "text": "3.3 Workout\n\nBriefly explain how each of the following events would affect the aggregate demand curve (draw the graph and use your words):\n\n\nA decrease in the price level.\nA decrease in government purchases.\nLower state personal income taxes\nLower interest rates.\nA lower exchange rate between the dollar and foreign currencies.\n\n\nConsider the following T-account.\n\n\nIf the reserve ratio is 20%, what amount is the bank holding in reserves and what amount would the bank loan out?\n\nWhat is the Velocity of money given the following economic conditions:\n\n\nMoney Supply = $50,000,000\nPrice Level = 115\nReal Output = 1,000,000 units\n\n\nAnswer the questions below given the following data\n\n\nMoney Supply Growth = 7%\nVelocity of Money Growth = 1%\nReal Output Growth = 6%\n\n\nWhat is the inflation rate\nWhat would the inflation rate be if the velocity of money was constant instead?\n\n\nConsider the following economic conditions:\n\n\nEquilibrium Fed Funds Rate = 2.5%\nCurrent inflation rate = 4.0%\nFed’s inflation target = 2.0%\nOutput gap = 0.2%\n\nIf the Fed places equal importance on the inﬂation and output gaps, what must the Federal funds target rate be?\n\nIf the monetary base is $4 trillion and the money supply is $16 trillion, what is the value of the money multiplier?",
     "crumbs": [
-      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Review for Exam 3</span>"
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Review for Exam 3</span>"
+    ]
+  },
+  {
+    "objectID": "Ch04-final-exam.html",
+    "href": "Ch04-final-exam.html",
+    "title": "4  Review for Final Exam",
+    "section": "",
+    "text": "4.1 Key Concepts and Definitions\nChapter 16: Fiscal Policy",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Review for Final Exam</span>"
+    ]
+  },
+  {
+    "objectID": "Ch04-final-exam.html#key-concepts-and-definitions",
+    "href": "Ch04-final-exam.html#key-concepts-and-definitions",
+    "title": "4  Review for Final Exam",
+    "section": "",
+    "text": "Fiscal policy tools\nAutomatic stabilizers vs discretionary fiscal policy\nEffects of fiscal policy\nExpansionary vs contractionary\nInterpretation using static and dynamic AD/AS model.\nGovernment budget deficits and crowding out.\nGovernment purchases multiplier – solving and interpretation.\nTax multiplier – solving and interpretation.\nBalanced budget “multiplier” – what does it imply?\nHow monetary and fiscal policy can work together.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Review for Final Exam</span>"
+    ]
+  },
+  {
+    "objectID": "Ch04-final-exam.html#sampple-multiple-choice",
+    "href": "Ch04-final-exam.html#sampple-multiple-choice",
+    "title": "4  Review for Final Exam",
+    "section": "4.2 Sampple Multiple Choice",
+    "text": "4.2 Sampple Multiple Choice\n\nAutomatic stabilizers refer to\n\n\nthe money supply and interest rates that automatically increase or decrease along with the business cycle\ngovernment spending and taxes that automatically increase or decrease along with the business cycle.\nchanges in the money supply and interest rates that are intended to achieve macroeconomic policy objectives.\nchanges in federal taxes and purchases that are intended to achieve macroeconomic policy objectives.\n\n\nExpansionary fiscal policy involves\n\n\nincreasing government purchases or decreasing taxes.\nincreasing taxes or decreasing government purchases.\nincreasing the money supply and decreasing interest rates.\ndecreasing the money supply and increasing interest rates.\n\n\nWhat is a structural relationship?\n\n\na relationship that depends on the size of firm investments in capital such as buildings and other structures\na relationship that depends on the basic behavior of consumers and firms and remains unchanged over long periods\na relationship between any two variables that is temporary\nany relationship that cannot be anticipated",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Review for Final Exam</span>"
+    ]
+  },
+  {
+    "objectID": "Ch04-final-exam.html#workout",
+    "href": "Ch04-final-exam.html#workout",
+    "title": "4  Review for Final Exam",
+    "section": "4.3 Workout",
+    "text": "4.3 Workout\n\nDraw the graph of the aggregate supply and demand model under expansionary and contractionary fiscal policy using static and dynamic methods.\n\n\nUnder expansionary fiscal policy AD should be shifting out to the right and under contractionary fiscal policy AD should be shifting in to the left. When using dynamic methods LRAS and SRAS will first shift out to the right.\nAsk your professor to draw this out during the review sessions if you are having trouble.\n\n\nIf real GDP increases by $200 billion when the government increases purchases by $100 billion, what is the government purchases multiplier?\n\n\nG-Multiplier = ($200 billion)/($100 billion)=2\n\n\nIf real GDP increases by $100 billion when transfer payments increase by $75 billion, what is the transfer payments multiplier?\n\n\nTR-Multiplier = ($100 billion)/($75 billion)= 1.33\n\n\nIf the tax multiplier is 2 and taxes decrease by $250 billion, by how much does real GDP increase?\n\n\nChange in RGDP= tax-Multiplier * change in taxes = 2 * 250 = $500 billion\n\n\nSuppose the hourly wage you are offered is $30 per hour and the value of CPI is 340. What was the real wage you were offered?\n\n\nreal wage= Nominal Wage/ price level= $30/340= $0.09",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Review for Final Exam</span>"
     ]
   },
   {
@@ -206,14 +236,14 @@
     ]
   },
   {
-    "objectID": "Appendix02.html",
-    "href": "Appendix02.html",
-    "title": "Econ21003-Studyguide",
+    "objectID": "Appendix02-formula-sheet.html",
+    "href": "Appendix02-formula-sheet.html",
+    "title": "Appendix B — Symbols, abbr. and formula",
     "section": "",
-    "text": "Coming soon",
+    "text": "Symbols and abbr\n\n\\(L=\\) Labor units, in persons or in hours\n\\(K=\\) Amount of physical capital\n\\(H=\\) Amount of human capital\n\\(N=\\) Amount of Natural resources\n\\(MB=\\) Marginal Benefit; \\(MC=\\) Marginal Cost; \\(MP=\\) Marginal Product\n\\(HH_s\\ or\\ hh_s=\\) house holds\n\\(PPF=\\) Production possibility Frontier\n\\(D=\\) Demand curve\n\\(GDP=\\) Gross Domestic Product\n\\(GNP=\\) Gross National Product\n\\(Y=\\) Consumers’ income, National Income, or GDP\n\\(C=\\) consumption; \\(\\mathrm{I}=\\) investment; \\(G=\\) Government purchases;\n\\(NX=\\) Net exports, which is (X-M) where \\(X=\\) exports; \\(M=\\) imports\n\\(CPI=\\) Consumer Price Index\n\\(Y/L=\\) Output per person, (Labor) Productivity\n\\(K/L=\\) Capital per worker (per person)\n\\(H/L=\\) Human capital per person\n\\(i=\\) Nominal interest rate; \\(r=\\) Real interest rate; \\(\\pi\\) Inflation or sometimes profit\n\\(P=\\) Price of a good or the price level\n\\(G=\\) government purchases ; \\(G\\&S=\\) Goods and services ; \\(Govt=\\) government\n\\(Q=\\) Quantity or amount of the good or service\n\\(S_{pvt}=\\) Private saving\n\\(S_{gov} \\ or \\ S_{pub}=\\) Public or government saving\n\\(T=\\) Net taxes, which is (Taxes-govt transfers)\n\\(RGDP=\\) Real GDP\n\\(NGDP=\\) Nominal GDP\n\\(S=\\) Supply Curve, or National Saving (in another context)\n\\(W=\\) Nominal Wage\n\\(w=\\) Real wage\n\\(A=\\) Technology or Total factor productivity\n\\(TFP=\\) Total factor productivity\n\n\n\nFormula*\n\n\\(\\text{growth of variable X }= (\\dfrac{X_{yr2}- X_{yr1}}{X_{yr1}})\\cdot 100 =  (\\dfrac{X_{yr2}}{X_{yr1}}-1)\\cdot 100\\)\n\\(Y = C + I + G + NX= C + I + G + X- M\\)\n\\(NGDP = \\text{Output of a given year valued at that year's prices}\\)\n\\(RGDP = \\text{Output of a given year valued at base year prices}\\)\n\\(GDP\\ deflator= \\dfrac{NGDP}{RGDP}\\times 100\\)\n\\[\n  \\begin{aligned}\n  GNP &= GDP + \\text{Net factor payments from abroad} \\\\\n      &= GDP + \\text{Income of domestic factors earned abroad} \\\\\n      &\\qquad - \\text{Income of foreign factors earned at home}\n  \\end{aligned}\n  \\]\n\\(CPI = \\dfrac{\\text{Cost of basket using current prices}}{\\text{Cost of basket using base year prices}}\\times 100\\)\n\\(\\text{Number of years for a variable to double} \\approx \\dfrac{70}{\\text{Growth rate of the varible}}\\)\n\\(\\text{Amount in Today's dollar} = \\text{Amount in year T}  \\times \\dfrac{\\text{Price level today}}{\\text{Price level in year T}}\\)\n\\(r = i - \\pi\\)\n\\(Y_d = Y -TR- T=\\) disposable income\n\nFor closed economy:\n\n\\(S_{pvt} = Y + TR - T -C\\)\n\\(S_{gov} = T-TR-G\\)\n\\(S= S_{pvt}+S_{gov}= Y-C-G\\)\n\\(S = I\\)\n\\(u-rate= 100\\times \\dfrac{\\# Unemployed}{\\# Labor\\ Force}\\)\n\\(L.F\\ partic.\\ rate= 100\\times \\dfrac{\\# Labor\\ Force}{\\# Adult\\ popn}\\)\n\nAdded for Exam 3:\n\n\\(Aggr. \\ demand: \\ Y_d= C+I+G+NX\\)\n\\(Aggr. \\ supply : Y_S= Y_N + a(P - P^e)\\)\n\\(Asset = Liabilities + Capital\\)\n\\(MS = mm\\times MB= \\frac{1}{R}\\times MB\\)\n\\(V= \\frac{P\\times Y}{M}\\Rightarrow M\\times V = P\\times Y\\)\n\nThe above equation in growth form:\n\n\\(g_M + g_V = g_P + g_Y\\)\n\\(FFTR= \\pi + r^{*} + \\frac{1}{2}\\times inflationGap + \\frac{1}{2} GDPGap= \\pi + r^{*} + \\frac{1}{2}\\cdot (\\pi-\\pi^{*}) + \\frac{1}{2}\\cdot (y-y_f)\\)",
     "crumbs": [
       "Appendices",
-      "<span class='chapter-number'>B</span>  <span class='chapter-title'>Appendix02.html</span>"
+      "<span class='chapter-number'>B</span>  <span class='chapter-title'>***Symbols, abbr. and formula***</span>"
     ]
   }
 ]
