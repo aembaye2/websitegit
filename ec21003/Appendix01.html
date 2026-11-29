@@ -122,35 +122,6 @@ div.callout-definition.callout-style-default .callout-icon::before, div.callout-
 }
 </style>
 
-  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
-  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
-
-<script type="text/javascript">
-const typesetMath = (el) => {
-  if (window.MathJax) {
-    // MathJax Typeset
-    window.MathJax.typeset([el]);
-  } else if (window.katex) {
-    // KaTeX Render
-    var mathElements = el.getElementsByClassName("math");
-    var macros = [];
-    for (var i = 0; i < mathElements.length; i++) {
-      var texText = mathElements[i].firstChild;
-      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
-        window.katex.render(texText.data, mathElements[i], {
-          displayMode: mathElements[i].classList.contains('display'),
-          throwOnError: false,
-          macros: macros,
-          fleqn: false
-        });
-      }
-    }
-  }
-}
-window.Quarto = {
-  typesetMath
-};
-</script>
 
 <link rel="stylesheet" href="assets/exercise-system/exercise-system.css">
 <meta name="twitter:title" content="Appendix A — Introduction to Personal Finance and Financial Independence – Econ21003-Studyguide">
@@ -444,7 +415,6 @@ window.Quarto = {
   <li><a href="#understand-the-power-of-compound-interest." id="toc-understand-the-power-of-compound-interest." class="nav-link" data-scroll-target="#understand-the-power-of-compound-interest."><span class="header-section-number">A.3</span> Understand the Power of Compound Interest.</a></li>
   <li><a href="#learn-how-to-invest-in-stocks-and-bonds." id="toc-learn-how-to-invest-in-stocks-and-bonds." class="nav-link" data-scroll-target="#learn-how-to-invest-in-stocks-and-bonds."><span class="header-section-number">A.4</span> Learn How to Invest in Stocks and Bonds.</a></li>
   <li><a href="#avoid-high-interest-debt-and-financial-speculation." id="toc-avoid-high-interest-debt-and-financial-speculation." class="nav-link" data-scroll-target="#avoid-high-interest-debt-and-financial-speculation."><span class="header-section-number">A.5</span> Avoid High-Interest Debt and Financial Speculation.</a></li>
-  <li><a href="#important-formula" id="toc-important-formula" class="nav-link" data-scroll-target="#important-formula"><span class="header-section-number">A.6</span> Important Formula</a></li>
   </ul>
 </nav>
     </div>
@@ -560,18 +530,8 @@ window.Quarto = {
 </ul>
 <p>The most important lesson is that financial security is built through consistent decisions, not one lucky investment.</p>
 <p>As you study economics, remember that personal finance is an everyday application of the subject. Scarcity forces you to make choices, opportunity cost helps you evaluate alternatives, compound interest shows the value of time, and economic incentives influence your spending and saving behavior.</p>
-</section>
-<section id="important-formula" class="level2" data-number="A.6">
-<h2 data-number="A.6" class="anchored" data-anchor-id="important-formula"><span class="header-section-number">A.6</span> Important Formula</h2>
-<div class="chapter-grid">
-<div>
-<p><strong><em>Symbols, abbr. and formula</em></strong> <span class="math inline">\(L=\)</span> Labor units, in persons or in hours <span class="math inline">\(K=\)</span> Amount of physical capital <span class="math inline">\(H=\)</span> Amount of human capital <span class="math inline">\(N=\)</span> Amount of Natural resources <span class="math inline">\(MB=\)</span> Marginal Benefit; <span class="math inline">\(MC=\)</span> Marginal Cost; <span class="math inline">\(MP=\)</span> Marginal Product <span class="math inline">\(HH_s\ or\ hh_s=\)</span> house holds <span class="math inline">\(PPF=\)</span> Production possibility Frontier <span class="math inline">\(D=\)</span> Demand curve <span class="math inline">\(GDP=\)</span> Gross Domestic Product <span class="math inline">\(GNP=\)</span> Gross National Product <span class="math inline">\(Y=\)</span> Consumers’ income, National Income, or GDP <span class="math inline">\(C=\)</span> consumption; <span class="math inline">\(\mathrm{I}=\)</span> investment; <span class="math inline">\(G=\)</span> Government purchases; <span class="math inline">\(NX=\)</span> Net exports, which is (X-M) \ where <span class="math inline">\(X=\)</span> exports; <span class="math inline">\(M=\)</span> imports <span class="math inline">\(CPI=\)</span> Consumer Price Index <span class="math inline">\(Y/L=\)</span> Output per person, (Labor) Productivity <span class="math inline">\(K/L=\)</span> Capital per worker (per person) <span class="math inline">\(H/L=\)</span> Human capital per person <span class="math inline">\(i=\)</span> Nominal interest rate; <span class="math inline">\(r=\)</span> Real interest rate; <span class="math inline">\(\pi\)</span> Inflation or sometimes profit <span class="math inline">\(P=\)</span> Price of a good or the price level <span class="math inline">\(G=\)</span> government purchases ; <span class="math inline">\(G\&amp;S=\)</span> Goods and services ; <span class="math inline">\(Govt=\)</span> government <span class="math inline">\(Q=\)</span> Quantity or amount of the good or service <span class="math inline">\(S_{pvt}=\)</span> Private saving <span class="math inline">\(S_{gov} \ or \ S_{pub}=\)</span> Public or government saving <span class="math inline">\(T=\)</span> Net taxes, which is (Taxes-govt transfers) <span class="math inline">\(RGDP=\)</span> Real GDP <span class="math inline">\(NGDP=\)</span> Nominal GDP <span class="math inline">\(S=\)</span> Supply Curve, or National Saving (in another context) <span class="math inline">\(W=\)</span> Nominal Wage <span class="math inline">\(w=\)</span> Real wage <span class="math inline">\(A=\)</span> Technology or Total factor productivity <span class="math inline">\(TFP=\)</span> Total factor productivity</p>
-<p><strong><em>Formula</em></strong>* <span class="math inline">\(Slope=\frac{Rise}{Run}= \frac{\Delta Y}{\Delta X}\)</span> <span class="math inline">\(Opportunity \ cost \ of X=| \frac{Amount\ of\ Y\ given\ up}{Amount\ of\ X\ obtained }|= | \frac{\Delta Y}{\Delta X} |\)</span> Standard method of percentage Change:\<br>
-<span class="math inline">\(\frac{End\ Value - Start\ Value}{Start\ Value}\times 100\)</span> \ e.g., <span class="math inline">\(\text{growth of variable X }= 100\cdot (\frac{X_2- X_1}{X_1}) = 100\cdot (\frac{X_2}{X_1}-1)\)</span> <span class="math inline">\(Y = C + I + G + NX= C + I + G + X- M\)</span> <span class="math inline">\(GDP = sum\ of\ P\times Q\)</span>, for all goods <span class="math inline">\(GDP\ deflator= \frac{NGDP}{RGDP}\times 100\)</span> <span class="math inline">\(GNP = GDP + \text{Net factor payment from abraod}\)</span> \ <span class="math inline">\(\qquad = GDP + \text{Income of domestic factors earned abroad}\)</span> \ <span class="math inline">\(\qquad \qquad \qquad - \text{income of Foreign factors earned at home}\)</span> %if <span class="math inline">\(Z= X\cdot Y  \Rightarrow  \%\Delta Z \approx \%\Delta X + \%\Delta Y\)</span> %if <span class="math inline">\(Z= X/Y \Rightarrow \%\Delta Z \approx \%\Delta X - \%\Delta Y\)</span> \ %For example, since <span class="math inline">\(Total\ Revenue = P \times Q \Rightarrow \%\Delta TR = \%\Delta P+ \%\Delta Q\)</span> After chapter 13: <span class="math inline">\(u-rate= 100\times \frac{\# Unemployed}{\# Labor\ Force}\)</span> <span class="math inline">\(L.F\ partic.\ rate= 100\times \frac{\# Labor\ Force}{\# Adult\ popn}\)</span> <span class="math inline">\(Cyclical\ unemployment= u-u^{*}\)</span> where, <span class="math inline">\(u=\)</span>actual unempl and <span class="math inline">\(u^*=\)</span> natural or full employment unemployment <span class="math inline">\(Value\ of\ money = 1/P\)</span> <span class="math inline">\(M\cdot V =P\cdot Y\)</span> <span class="math inline">\(Aggr. \ demand: \ Y_d= C+I+G+NX\)</span> <span class="math inline">\(Aggr. \ supply : Y_S= Y_N + a(P - P^e)\)</span> <span class="math inline">\(CPI = \frac{\text{Cost of basket using current prices}}{\text{Cost of basket using base year prices}}\times 100\)</span> <span class="math inline">\(\text{Number of years a variable to double} \approx \frac{70}{\text{Growth rate of the varible}}\)</span> <span class="math inline">\(Amount \ in \ Today's \ dollar \ = Amount \ in \ year \ T  \times \frac{\text{Price level today}}{\text{Price level in year T}}\)</span> <span class="math inline">\(r = i - \pi\)</span> and <span class="math inline">\(r^e = i - \pi^e\)</span> <span class="math inline">\(real\ wage =W/P\)</span> <span class="math inline">\(Prod.\ function: \ Y = AF(L, K, H, N)\)</span> <span class="math inline">\(Y_d = Y - T=\)</span> disposable income For closed economy: \ <span class="math inline">\(S_{pvt} = Y -T-C\)</span> \ <span class="math inline">\(S_{gov} = T-G\)</span> \ <span class="math inline">\(S= S_{pvt}+S_{gov}= Y-C-G\)</span>\</p>
-</div>
 
 
-</div>
 </section>
 
 </main> <!-- /main -->
